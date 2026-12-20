@@ -1,9 +1,9 @@
-name: Technical Documenter (centralizado agents-mcp)
+name: Technical Documenter (centralizado agents-brain-community)
 
 on:
   workflow_dispatch:
 
-# PAUSA CTO ControleOnline/agents-mcp#201 (2026-08-29)
+# PAUSA CTO ControleOnline/agents-brain-community#201 (2026-08-29)
 # Trigger original desativado: push em master, staging.
 # Este workflow atribuia copilot-swe-agent[bot].
 
@@ -16,4 +16,4 @@ jobs:
   technical-documenter:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Technical Documenter Copilot dispatch paused by ControleOnline/agents-mcp#201"
+      - run: echo "Technical Documenter Copilot dispatch paused by ControleOnline/agents-brain-community#201"
