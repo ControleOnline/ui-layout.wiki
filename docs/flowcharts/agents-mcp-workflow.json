@@ -1,5 +1,5 @@
 {
-  "flowKey": "agents-brain-community-workflow",
+  "flowKey": "agents-mcp-workflow",
   "appType": "ADMIN",
   "title": "Agents-MCP — workflow completo",
   "summary": "Fluxo ponta a ponta agents-brain-community: captura, Developer task-id, dual-gate QA/Security, DevOps RC, hotfix.",
